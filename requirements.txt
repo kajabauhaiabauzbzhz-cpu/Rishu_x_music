@@ -6,4 +6,4 @@ psutil
 python-dotenv
 pymongo[srv]
 gTTS
-
+pillow>=10.1
