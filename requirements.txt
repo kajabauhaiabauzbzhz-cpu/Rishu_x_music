@@ -1,9 +1,9 @@
-pyrofork
-tgcrypto
+kurigram
 py-tgcalls
-yt-dlp[default]
-psutil
+TgCrypto
+yt-dlp[default,deno]
 python-dotenv
-pymongo[srv]
+psutil
+pymongo
+Pillow
 gTTS
-pillow>=10.1
